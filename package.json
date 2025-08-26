@@ -1,0 +1,57 @@
+{
+  "name": "vue3-tailwind-modal",
+  "version": "1.0.3",
+  "description": "A simple TailwindCSS modal, written in Vue3.",
+  "keywords": [
+    "vue3",
+    "modal",
+    "lightbox",
+    "tailwind",
+    "vue",
+    "vuejs"
+  ],
+  "homepage": "https://github.com/Nathanjms/vue3-tailwind-modal#readme",
+  "bugs": {
+    "url": "https://github.com/Nathanjms/vue3-tailwind-modal/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nathanjms/vue3-tailwind-modal.git"
+  },
+  "license": "MIT",
+  "author": "Nathan James <nathan@nathanjms.co.uk>",
+  "main": "./dist/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "typings": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "package.json",
+    "README.md",
+    "global.d.ts"
+  ],
+  "scripts": {
+    "dev:install": "(cd ./playground && npm install)",
+    "dev:run": "(cd ./playground && npm run dev)",
+    "dev:run-pack": "(cd ./playground && npm run dev:usepack)",
+    "prepublishOnly": "npm run build:vite",
+    "build:vite": "vite build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.2",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "tsup": "^8.0.2",
+    "typescript": "~5.4.3",
+    "vite": "^5.2.7",
+    "vite-plugin-dts": "^3.8.1",
+    "vue-tsc": "^2.0.7"
+  },
+  "peerDependencies": {
+    "vue": "^3"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": true
+    }
+  }
+}
